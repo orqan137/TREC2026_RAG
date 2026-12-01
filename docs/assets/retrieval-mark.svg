@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">TREC2026 RAG repository mark</title>
+  <desc id="desc">Three document lines and a mint search lens on a navy square. An original repository mark, not an official TREC logo.</desc>
+  <rect width="96" height="96" rx="24" fill="#14263d"/>
+  <path d="M24 27h36M24 40h25M24 53h18" fill="none" stroke="#e5edf5" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="59" cy="57" r="13" fill="none" stroke="#73e0c2" stroke-width="6"/>
+  <path d="m69 67 10 10" stroke="#73e0c2" stroke-width="6" stroke-linecap="round"/>
+</svg>
